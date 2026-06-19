@@ -1,4 +1,5 @@
-# ClearShield-Securitygit init
+# ClearShield-Security
+git init
    git add .
    git commit -m "Initial site"
    git branch -M main
